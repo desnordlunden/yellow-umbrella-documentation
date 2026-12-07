@@ -27,7 +27,7 @@ Explore selected workflows in more detail:
 
 - [Väruld Image Creator](modules/varuld-image-creator.md) — context-aware image planning, controlled creative variation, illustration review and publication-ready assets.
 - [Adventure Hooks](modules/adventure-hooks.md) — structured AI generation of RPG adventure hooks, quality evaluation, validation and recoverable publication workflows.
-- [Väruld Material Compiler](modules/publish-material.md) — structured content, asset validation, reusable document models and automated PDF and EPUB publishing.
+- [Väruld Material Compiler](modules/varuld-material-compiler.md) — structured content, asset validation, reusable document models and automated PDF and EPUB publishing.
 
 ## Why build a modular workspace?
 
