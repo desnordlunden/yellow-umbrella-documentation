@@ -31,13 +31,14 @@ The goal is not to replace the creator. It is to reduce repetitive work and make
 
 ## From structured knowledge to published material
 
-A representative workflow is:
+A representative creative production workflow is:
 
-1. Maintain characters, places, cultures and other source material in Notion.
-2. Use specialised tools to create or refine content with relevant context.
-3. Review and validate results before publication.
-4. Maintain metadata and prepare illustrations and other assets.
-5. Compile selected structured content into publication formats.
+1. **Foundation data** — establish the basic structured information in Notion.
+2. **AI-assisted generation** — develop content from the foundation data, taking relevant world context and the selected creative palette into account.
+3. **Review and validation** — review the generated material and validate it against the established context and requirements.
+4. **Quality and style checks** — assess consistency, writing quality and adherence to the intended style.
+5. **Illustrations** — create visual assets that complement the reviewed content and its creative palette.
+6. **Publication** — compile the finished text and illustrations into a PDF.
 
 The publication compiler supports illustrated, printer-friendly and watermarked demo PDFs as well as EPUB. It validates required content and assets and uses a shared document model across output variants.
 
