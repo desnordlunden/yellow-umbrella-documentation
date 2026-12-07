@@ -21,6 +21,13 @@ Yellow Umbrella connects structured source material, creative tools, human revie
 | Publishing | Compilation of novels, RPG adventures, country books and collections into PDF and EPUB |
 | Audio production | Generation of narrated Stories from Väruld podcast episodes |
 
+## Example modules
+
+Explore two workflows in more detail:
+
+- [Väruld Image Creator](modules/varuld-image-creator.md) — context-aware image planning, controlled creative variation, illustration review and publication-ready assets.
+- [Adventure Hooks](modules/adventure-hooks.md) — structured AI generation of RPG adventure hooks, quality evaluation, validation and recoverable publication workflows.
+
 ## Why build a modular workspace?
 
 Creative production involves more than generating text. It also requires consistency with existing material, editorial decisions, reliable storage, reusable assets and repeatable publication processes.
