@@ -18,15 +18,16 @@ Yellow Umbrella connects structured source material, creative tools, human revie
 | Knowledge management | Notion metadata maintenance, backups, image classification and adventure structure diagrams |
 | AI quality assurance | Prompt testing across models, deterministic output checks and semantic evaluation |
 | Retrieval-augmented generation (RAG) | Local corpus export, chunking, embeddings, hybrid retrieval and verification |
-| Publishing | Compilation of novels, RPG adventures, country books and collections into PDF and EPUB |
+| Publishing | Compilation of novels into PDF and Väruld publications into PDF and EPUB |
 | Audio production | Generation of narrated Stories from Väruld podcast episodes |
 
 ## Example modules
 
-Explore two workflows in more detail:
+Explore selected workflows in more detail:
 
 - [Väruld Image Creator](modules/varuld-image-creator.md) — context-aware image planning, controlled creative variation, illustration review and publication-ready assets.
 - [Adventure Hooks](modules/adventure-hooks.md) — structured AI generation of RPG adventure hooks, quality evaluation, validation and recoverable publication workflows.
+- [Publish Material](modules/publish-material.md) — structured content, asset validation, reusable document models and automated PDF and EPUB publishing.
 
 ## Why build a modular workspace?
 
