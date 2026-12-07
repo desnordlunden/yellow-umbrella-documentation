@@ -1,4 +1,4 @@
-# Publish Material
+# Väruld Material Compiler
 
 *From structured knowledge and reviewed creative content to reproducible, publication-ready books.*
 
@@ -6,20 +6,11 @@
 
 ## Purpose
 
-Publish Material is a family of specialised modules for manuscript import and book compilation. It separates the content of a publication from its presentation, allowing structured material maintained in Notion to be assembled into finished books without manually laying out each publication variant.
+Väruld Material Compiler assembles illustrated RPG and worldbuilding publications from structured content maintained in Notion. It separates content from presentation, allowing finished books to be produced in several formats without manually laying out each publication variant.
 
-The modules share typography and output conventions while retaining their own workflows, validation rules and rendering responsibilities.
+## Supported publications
 
-## Publication tools
-
-| Tool | Purpose | Output |
-| --- | --- | --- |
-| Book Review Importer | Split Markdown or plain-text manuscripts into ordered chapter parts and preview them before import | Structured manuscript records in Notion |
-| Väruld Material Compiler | Assemble illustrated RPG and worldbuilding publications from linked structured content | Illustrated PDF, printer-friendly PDF, watermarked demo PDF and EPUB |
-
-## Väruld Material Compiler
-
-This compiler supports NPC collections, flora and fauna collections, RPG adventures and country books. It resolves the selected publication's related content, illustrations, covers, special texts and publication metadata into a shared document model.
+The compiler supports NPC collections, flora and fauna collections, RPG adventures and country books. It resolves the selected publication's related content, illustrations, covers, special texts and publication metadata into a shared document model.
 
 ### Workflow
 
@@ -54,22 +45,18 @@ Relationships in the underlying content become useful navigation in the final pu
 
 Illustration metadata from workflows such as [Väruld Image Creator](varuld-image-creator.md) supports the selection, placement and accessibility of visual assets.
 
-## Book Review Importer
-
-The importer reads a Markdown or plain-text manuscript, splits it into ordered chapter parts and presents a preview before creating corresponding review records in Notion. This is a separate workflow from book compilation.
-
 ## Technical design
 
-- **C# / .NET / WPF:** specialised modules within the Yellow Umbrella desktop workspace.
+- **C# / .NET / WPF:** a specialised module within the Yellow Umbrella desktop workspace.
 - **Notion REST API:** structured source content, publication relationships and asset metadata.
-- **Markdig:** Markdown conversion for the publication compilers.
+- **Markdig:** Markdown conversion for publication rendering.
 - **Typst:** external PDF typesetting and compilation engine.
 - **Microsoft Automatic Graph Layout (MSAGL):** graph layout for RPG adventure structure diagrams.
 - **Shared typography and document models:** reusable presentation conventions and consistent output variants.
 
-These publication workflows do not require OpenAI. AI-assisted content creation takes place upstream in other modules; compilation operates on the material already stored in the knowledge base.
+This compilation workflow does not require OpenAI. AI-assisted content creation takes place upstream in other modules; compilation operates on the material already stored in the knowledge base.
 
-## What this module family demonstrates
+## What this module demonstrates
 
 - Separation of structured content from presentation.
 - Validation before document generation.
@@ -78,4 +65,4 @@ These publication workflows do not require OpenAI. AI-assisted content creation 
 - Accessible illustration metadata and linked document navigation.
 - Integration of external APIs, structured data and a typesetting engine.
 
-This page describes the documented workflows of Publish Material within Yellow Umbrella, not a standalone software distribution.
+This page describes the documented workflow of Väruld Material Compiler within Yellow Umbrella, not a standalone software distribution.
