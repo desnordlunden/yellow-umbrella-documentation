@@ -10,12 +10,11 @@ Publish Material is a family of specialised modules for manuscript import and bo
 
 The modules share typography and output conventions while retaining their own workflows, validation rules and rendering responsibilities.
 
-## Three complementary tools
+## Publication tools
 
 | Tool | Purpose | Output |
 | --- | --- | --- |
 | Book Review Importer | Split Markdown or plain-text manuscripts into ordered chapter parts and preview them before import | Structured manuscript records in Notion |
-| Novel Compiler | Assemble a novel from book metadata, ordered prose, cover and supplementary texts | A5 PDF and Typst source |
 | Väruld Material Compiler | Assemble illustrated RPG and worldbuilding publications from linked structured content | Illustrated PDF, printer-friendly PDF, watermarked demo PDF and EPUB |
 
 ## Väruld Material Compiler
@@ -54,12 +53,6 @@ The compiler also creates structure diagrams for RPG adventures. Country books a
 Relationships in the underlying content become useful navigation in the final publication. For example, a physical object linked to a character can appear under that character's equipment with a clickable reference to the object's description. PDF references include the relevant page; EPUB links point to the object's section.
 
 Illustration metadata from workflows such as [Väruld Image Creator](varuld-image-creator.md) supports the selection, placement and accessibility of visual assets.
-
-## Novel Compiler
-
-The Novel Compiler retrieves an unpublished book and its related content, validates continuous chapter and part numbering and consistent chapter names, and compiles an A5 novel with cover, title page, copyright page, chapters and final text.
-
-Both the generated Typst source and compiled PDF are retained. The compilation process does not edit the source records in Notion. EPUB support for novels is not yet implemented.
 
 ## Book Review Importer
 
