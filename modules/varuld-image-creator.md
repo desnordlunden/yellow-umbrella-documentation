@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Väruld Image Creator turns structured world information into illustrations that belong to a specific subject and publication. Instead of asking an image model to invent an entire scene from a short prompt, the module builds an editable image plan from established information, visual guidance and controlled creative variation.
+Väruld Image Creator turns structured world information into illustrations that belong to a specific subject and publication. Instead of asking an image model to invent an entire scene from a short prompt, the module builds an editable image plan from established information, visual guidance, controlled creative variation and optional user-provided text and/or images.
 
 It supports character portraits (NPCs), locations, countries, flora and fauna, free compositions, physical items and player handouts.
 
@@ -15,15 +15,18 @@ It supports character portraits (NPCs), locations, countries, flora and fauna, f
 1. **Select the subject and publication.** Read relevant source information from Notion.
 2. **Resolve context and palette.** Combine subject, country, publication and palette guidance as appropriate for the illustration type.
 3. **Introduce creative variation.** Retrieve one creative draw from the [Prompt Seeds API](https://github.com/desnordlunden/prompt-seeds-documentation). Mood and dynamics can influence framing, movement, rhythm, lighting and atmosphere, without overriding established facts or the publication palette.
-4. **Prepare the image plan.** Create an editable plan that can be reviewed and refined before generation.
-5. **Generate and review.** Generate or edit the image using OpenAI. Approve the result before saving it as a PNG.
-6. **Publish the asset.** Store the illustration in Notion with alt text, illustration type, a unique placement key and links to the publication and relevant subject.
+4. **Add optional input.** Supply additional text, reference images, or both to guide the illustration.
+5. **Generate the image plan.** Use AI to combine the available inputs into an editable image plan that can be reviewed and refined before image generation.
+6. **Generate and review.** Generate or edit the image using OpenAI. Approve the result before saving it as a PNG.
+7. **Publish the asset.** Store the illustration in Notion with alt text, illustration type, a unique placement key and links to the publication and relevant subject.
 
 ```mermaid
 flowchart TD
-    A[Structured subject data] --> D[Editable image plan]
-    B[World context and palette] --> D
-    C[Prompt Seeds mood and dynamics] --> D
+    A[Structured subject data] --> P[AI image plan generation]
+    B[World context and palette] --> P
+    C[Prompt Seeds mood and dynamics] --> P
+    U[Optional user input: text and/or images] --> P
+    P --> D[Editable image plan]
     D --> E[Image generation and editing]
     E --> F{Approved?}
     F -->|Needs refinement| D
@@ -46,7 +49,7 @@ This separation is important: an illustration should reflect the intended subjec
 
 ## Technical design
 
-The module is a WPF component in the Yellow Umbrella desktop workspace. It uses Notion for structured source material and illustration records, OpenAI for image planning, generation, editing and alt text, and Prompt Seeds for controlled creative variation. Shared services provide model-role selection and Prompt Seeds access.
+The module is a WPF component in the Yellow Umbrella desktop workspace. It uses Notion for structured source material and illustration records, OpenAI for AI-assisted image plan generation, image generation, editing and alt text, and Prompt Seeds for controlled creative variation. Shared services provide model-role selection and Prompt Seeds access.
 
 The approved image and its metadata become reusable publication assets. The publication relationship and placement key allow downstream publishing workflows to identify the intended illustration without relying only on its filename.
 
